@@ -6,4 +6,4 @@ Assistente privado com chat, memórias, tarefas, notas, edição de fotos, cria�
 
 Conectado ao Vercel: https://meu-assistente-ia-weld.vercel.app
 
-Configure `GEMINI_API_KEY` nas Environment Variables do Vercel.
+Configure `AI_GATEWAY_API_KEY` nas Environment Variables do Vercel.
